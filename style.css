@@ -1,0 +1,395 @@
+/* =========================================================
+   Beier Chen — personal site
+   Minimal academic style, dark theme
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0b0b0c;
+  --bg-soft: #111113;
+  --line: #232326;
+  --text: #ececee;
+  --muted: #8d8d93;
+  --accent: #c8c8cc;
+  --max: 760px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Navigation ---------- */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(11, 11, 12, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+
+.nav nav {
+  display: flex;
+  gap: 26px;
+}
+
+.nav nav a {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.nav nav a:hover {
+  color: var(--text);
+}
+
+.nav nav a.active {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+/* ---------- Layout ---------- */
+
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 156px 0 78px;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* ---------- Avatar ---------- */
+
+.avatar {
+  display: block;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 1px solid #2c2c30;
+  filter: grayscale(18%) contrast(1.03);
+  margin-bottom: 30px;
+  transition: filter 0.4s ease, border-color 0.4s ease, transform 0.4s ease;
+}
+
+.avatar:hover {
+  filter: none;
+  border-color: #3d3d43;
+  transform: translateY(-2px);
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-weight: 400;
+  font-size: clamp(2.3rem, 6vw, 3.3rem);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  font-size: 1.02rem;
+  color: #cfcfd4;
+  max-width: 34em;
+}
+
+.org {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.btn:hover {
+  background: var(--bg-soft);
+  border-color: #35353a;
+}
+
+.btn-solid {
+  background: #f2f2f4;
+  color: #0b0b0c;
+  border-color: #f2f2f4;
+}
+
+.btn-solid:hover {
+  background: #d9d9dd;
+  border-color: #d9d9dd;
+}
+
+.btn-small {
+  padding: 7px 14px;
+  font-size: 0.78rem;
+  margin-top: 26px;
+}
+
+/* ---------- Sections ---------- */
+
+.block {
+  padding: 62px 0 76px;
+  border-bottom: 1px solid var(--line);
+  /* keeps section headings clear of the fixed nav when jumping via anchors */
+  scroll-margin-top: 80px;
+}
+
+.section-label {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+
+.block-body p {
+  margin-bottom: 16px;
+  color: #d2d2d6;
+}
+
+.block-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Education entries ---------- */
+
+.entry {
+  padding: 0 0 26px;
+  margin-bottom: 26px;
+  border-bottom: 1px solid #1b1b1e;
+}
+
+.entry:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.entry-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.entry-head h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.entry-date {
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+}
+
+.entry-sub {
+  margin-top: 6px;
+  font-size: 0.94rem;
+  color: #c4c4c9;
+}
+
+.entry-note {
+  margin-top: 4px;
+  font-size: 0.83rem;
+  color: var(--muted);
+}
+
+/* ---------- Interests ---------- */
+
+.tag-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag-list li {
+  font-size: 0.82rem;
+  color: #cfcfd4;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+/* ---------- Contact ---------- */
+
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  padding: 12px 0;
+  border-bottom: 1px solid #1b1b1e;
+}
+
+.contact-list li:first-child {
+  padding-top: 0;
+}
+
+.contact-key {
+  width: 76px;
+  flex: 0 0 76px;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.contact-list a {
+  font-size: 0.94rem;
+  border-bottom: 1px solid #2e2e33;
+  transition: border-color 0.25s ease, color 0.25s ease;
+  word-break: break-word;
+}
+
+.contact-list a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.footer-note {
+  margin-top: 4px;
+  opacity: 0.7;
+}
+
+/* ---------- Scroll reveal ---------- */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 620px) {
+  .nav nav {
+    gap: 16px;
+  }
+  .nav nav a {
+    font-size: 0.76rem;
+  }
+  .hero {
+    padding-top: 120px;
+  }
+  .contact-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .contact-key {
+    width: auto;
+    flex: none;
+  }
+}

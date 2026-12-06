@@ -1,11 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My Github Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beier Chen</title>
+  <meta name="description" content="Beier Chen — BEng (Hons) Data Science and Big Data Technology with Contemporary Entrepreneurialism, Xi'an Jiaotong-Liverpool University.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>Hello, this is my personal website</h1>
-    <p>This webpage is for CSI coursework Q2.</p>
+<body id="top">
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top">Beier Chen</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero reveal">
+      <img class="avatar" src="assets/avatar.jpg"
+           alt="Portrait of Beier Chen" width="480" height="480">
+      <p class="eyebrow">BEng (Hons) · Data Science</p>
+      <h1>Beier&nbsp;Chen</h1>
+      <p class="subtitle">
+        Data Science and Big Data Technology with Contemporary Entrepreneurialism
+      </p>
+      <p class="org">Xi'an Jiaotong-Liverpool University</p>
+
+      <div class="hero-actions">
+        <a class="btn" href="mailto:beier.chen24@student.xjtlu.edu.cn">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="block">
+      <h2 class="section-label">About</h2>
+      <div class="block-body reveal">
+        <p>
+          I am an undergraduate student at Xi'an Jiaotong-Liverpool University, studying
+          Data Science and Big Data Technology with Contemporary Entrepreneurialism.
+          My work sits between the technical and the practical: building models,
+          understanding the systems that carry data, and turning both into something useful.
+        </p>
+        <p>
+          I am currently working on machine learning fundamentals, computer networks,
+          and distributed data systems, and I am preparing for graduate study in
+          data science and applied machine learning.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="block">
+      <h2 class="section-label">Education</h2>
+      <div class="block-body reveal">
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Xi'an Jiaotong-Liverpool University</h3>
+            <span class="entry-date">2023 &ndash; 2027</span>
+          </div>
+          <p class="entry-sub">
+            BEng (Hons) &middot; Data Science and Big Data Technology with
+            Contemporary Entrepreneurialism
+          </p>
+          <p class="entry-note">
+            Suzhou / Taicang, China &middot; Joint programme with the University of Liverpool
+          </p>
+        </div>
+
+        <div class="entry">
+          <div class="entry-head">
+            <h3>Relevant Coursework</h3>
+          </div>
+          <p class="entry-sub">
+            Machine Learning &middot; Computer Networks &middot; Distributed Systems
+            &middot; Database Systems &middot; Data Structures and Algorithms
+            &middot; Statistics and Probability
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Interests ===== -->
+    <section id="interests" class="block">
+      <h2 class="section-label">Interests</h2>
+      <div class="block-body reveal">
+        <ul class="tag-list">
+          <li>Machine Learning</li>
+          <li>Distributed Data Systems</li>
+          <li>Computer Networks</li>
+          <li>Data Visualisation</li>
+          <li>Product &amp; Entrepreneurship</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="block">
+      <h2 class="section-label">Contact</h2>
+      <div class="block-body reveal">
+        <ul class="contact-list">
+          <li>
+            <span class="contact-key">Email</span>
+            <a href="mailto:beier.chen24@student.xjtlu.edu.cn">
+              beier.chen24@student.xjtlu.edu.cn
+            </a>
+          </li>
+          <li>
+            <span class="contact-key">GitHub</span>
+            <a href="https://github.com/beierchen1221" target="_blank" rel="noopener">
+              github.com/beierchen1221
+            </a>
+          </li>
+          <li>
+            <span class="contact-key">CV</span>
+            <a href="assets/CV.pdf" download>Download PDF</a>
+          </li>
+        </ul>
+
+        <button class="btn btn-small" id="copy-email"
+                data-email="beier.chen24@student.xjtlu.edu.cn">
+          Copy email address
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Beier Chen</p>
+    <p class="footer-note">Built with plain HTML, CSS and a little JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
